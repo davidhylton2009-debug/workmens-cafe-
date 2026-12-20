@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Workmen's Cafe | Charleston, SC</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Georgia, serif;
+  background: #fff8ed;
+  color: #392820;
+  line-height: 1.6;
+}
+
+header {
+  background: #782d28;
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+}
+
+header h1 {
+  font-size: 38px;
+}
+
+nav {
+  margin-top: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+}
+
+.hero {
+  min-height: 400px;
+  background: linear-gradient(#0007,#0008),
+  url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1400')
+  center/cover;
+  color: white;
+  text-align: center;
+  padding: 110px 20px;
+}
+
+.hero h2 {
+  font-size: 42px;
+}
+
+.hero p {
+  font-size: 19px;
+  margin: 15px;
+}
+
+.button {
+  display: inline-block;
+  background: #a13b30;
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  margin-top: 15px;
+  border-radius: 5px;
+}
+
+section {
+  padding: 60px 8%;
+}
+
+h2 {
+  text-align: center;
+  color: #782d28;
+  margin-bottom: 25px;
+  font-size: 32px;
+}
+
+.intro {
+  max-width: 750px;
+  margin: auto;
+  text-align: center;
+}
+
+.menu {
+  background: #f0e5d4;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 20px;
+  max-width: 850px;
+  margin: auto;
+}
+
+.item {
+  background: white;
+  padding: 25px;
+  border-bottom: 4px solid #c59a60;
+  border-radius: 5px;
+}
+
+.item h3 {
+  color: #782d28;
+  margin-bottom: 10px;
+}
+
+.visit {
+  background: #782d28;
+  color: white;
+  text-align: center;
+}
+
+.visit h2 {
+  color: white;
+}
+
+footer {
+  background: #281c18;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+@media(max-width:600px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .hero h2 {
+    font-size: 32px;
+  }
+  nav a {
+    display: inline-block;
+    margin: 5px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>WORKMEN'S CAFE</h1>
+<p>Good Food. Good People. Southern Hospitality.</p>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#menu">Menu</a>
+<a href="#visit">Visit Us</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<h2>Welcome to Workmen's Cafe</h2>
+<p>Good food, friendly faces, and Southern comfort.</p>
+<a class="button" href="#menu">Explore Our Menu</a>
+</div>
+
+<section id="about">
+<h2>Our Story</h2>
+<div class="intro">
+<p>
+Welcome to Workmen's Cafe, a neighborhood cafe
+in the heart of James Island, Charleston, South Carolina.
+Our goal is to bring people together with good food,
+great hospitality, and a welcoming atmosphere.
+</p>
+</div>
+</section>
+
+<section class="menu" id="menu">
+<h2>Our Menu</h2>
+<p class="intro">A sample menu inspired by Southern comfort food.</p>
+<br>
+<div class="grid">
+<div class="item">
+<h3>Southern Favorites</h3>
+<p>Fried chicken</p>
+<p>Fried pork chops</p>
+<p>Meatloaf and gravy</p>
+<p>BBQ ribs</p>
+</div>
+
+<div class="item">
+<h3>Homestyle Sides</h3>
+<p>Macaroni and cheese</p>
+<p>Collard greens</p>
+<p>Lima beans</p>
+<p>Red rice</p>
+<p>Cornbread</p>
+</div>
+
+<div class="item">
+<h3>Breakfast</h3>
+<p>Eggs and toast</p>
+<p>Biscuits and gravy</p>
+<p>Pancakes</p>
+<p>Breakfast sandwiches</p>
+</div>
+
+<div class="item">
+<h3>Drinks</h3>
+<p>Fresh coffee</p>
+<p>Iced tea</p>
+<p>Lemonade</p>
+<p>Soft drinks</p>
+</div>
+</div>
+</section>
+
+<section id="about">
+<h2>More Than Just a Meal</h2>
+<div class="intro">
+<p>
+A neighborhood cafe is about more than what's on the plate.
+It's about community, familiar faces, and making everyone
+feel welcome.
+</p>
+</div>
+</section>
+
+<section class="visit" id="visit">
+<h2>Come See Us!</h2>
+<h3>Workmen's Cafe</h3>
+<p>James Island, Charleston, South Carolina</p>
+<p>Official address and opening hours coming soon.</p>
+</section>
+
+<footer>
+<h3>WORKMEN'S CAFE</h3>
+<p>GOOD FOOD. GOOD PEOPLE. SOUTHERN HOSPITALITY.</p>
+<p>© 2026 Workmen's Cafe</p>
+</footer>
+
+</body>
+</html>
